@@ -21,7 +21,7 @@ module top(CLOCK_50, SW, KEY, LEDR, VGA_R, VGA_G, VGA_B, VGA_HS, VGA_VS,
     output VGA_SYNC_N;
     output VGA_CLK;    
 
-	// fire reset when SW9 is down for now (later use KEY0 and replace keys with PS2 keyboard)
+	// fire reset when SW9 is up for now (later use KEY0 and replace keys with PS2 keyboard)
 	wire resetn = ~SW[9];
 
 	// game logic wiring
