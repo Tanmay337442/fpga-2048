@@ -1004,7 +1004,7 @@ module render_grid(clk, resetn, go, grid_in, VGA_x, VGA_y, VGA_color, VGA_write,
 	reg [1:0] xcounter, ycounter;
 	wire [3:0] position = {ycounter, xcounter};
 
-	render_cell cell(clk, resetn, cell_go, cell_num, ycounter, xcounter, VGA_x, VGA_y, VGA_color, VGA_write, cell_done);
+	render_cell rendercell(clk, resetn, cell_go, cell_num, ycounter, xcounter, VGA_x, VGA_y, VGA_color, VGA_write, cell_done);
 
 	// cases for numbers
     always @(*) begin
@@ -1131,14 +1131,14 @@ module render(clk, resetn, grid_in, state, VGA_x, VGA_y, VGA_color, VGA_write);
 	always @(posedge clk) begin
 		if (!resetn) begin
 			drawing <= DRAWING_BG;
-			display_state <= state;
-			display_grid <= grid_in;
+			display_state <= INIT;
+			display_grid <= 64'd0;
 		end
 		else begin
 			case (drawing)
 				DRAWING_DONE: begin
 					// if drawing is done but the state changes then we need to draw the new background
-					if (state != display_state) begin
+					if (state != display_state && state != PLAYING) begin
 						display_state <= state;
 						drawing <= DRAWING_BG;
 					end
@@ -1176,16 +1176,12 @@ module render(clk, resetn, grid_in, state, VGA_x, VGA_y, VGA_color, VGA_write);
 						case (state)
 							// draw the grid once the background is done loading
 							INIT: begin
-								if (grid_in != display_grid) begin
-									display_grid <= grid_in;
-									drawing <= DRAWING_GRID;
-								end
+								display_grid <= grid_in;
+								drawing <= DRAWING_GRID;
 							end
 							PLAYING: begin
-								if (grid_in != display_grid) begin
-									display_grid <= grid_in;
-									drawing <= DRAWING_GRID;
-								end
+								display_grid <= grid_in;
+								drawing <= DRAWING_GRID;
 							end
 							WIN: begin
 								// if the game is won after drawing the background
@@ -1206,7 +1202,7 @@ module render(clk, resetn, grid_in, state, VGA_x, VGA_y, VGA_color, VGA_write);
 						drawing <= DRAWING_DONE;
 					end
 				end
-				default: drawing <= DRAWING_DONE;
+				default: drawing <= DRAWING_BG;
 			endcase
 		end
 	end

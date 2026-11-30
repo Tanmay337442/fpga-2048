@@ -3,13 +3,12 @@ module scoreCalc(receivedScore, clock, enable, reset, updatedScore);
   input clock;
   input enable;
   input reset;
-  output reg [7:0] updatedScore;
+  output reg [31:0] updatedScore;
 
   always@(posedge clock, negedge reset) begin
     if(!reset) begin
-      updatedScore <= 7'b0;
+      updatedScore <= 32'b0;
     end
-
     else if (enable) begin
       updatedScore <= updatedScore + receivedScore;
     end
