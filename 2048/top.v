@@ -34,20 +34,23 @@ module top(CLOCK_50, SW, KEY, LEDR, VGA_R, VGA_G, VGA_B, VGA_HS, VGA_VS,
 	wire [63:0] grid; // current grid
 	wire [1:0] state;
 	wire [31:0] score;
+    wire [39:0] BCDScore;
 	gamecontroller gamecontrol(CLOCK_50, resetn, KEY, grid, state, score);
 
 	// INIT = 2'b00, PLAYING = 2'b01, WIN = 2'b10, LOSS = 2'b11
 	assign LEDR[1:0] = state; // light up LEDRs based on states
     assign LEDR[9:6] = ~KEY;
-	assign LEDR[5:2] = 8'b0;
+	assign LEDR[5:2] = 4'b0;
 
 	wire [COLOR_DEPTH-1:0] color;
     wire [nX-1:0] X;
     wire [nY-1:0] Y;
     wire write;
 
+    scoreconversion convertscore(score, BCDScore); 
+
 	// rendering wiring
-	render renderer(CLOCK_50, resetn, grid, state, X, Y, color, write);
+	render renderer(CLOCK_50, resetn, grid, state, BCDScore, X, Y, color, write);
 
 	// instantiate VGA adapter
     vga_adapter VGA (

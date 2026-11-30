@@ -782,6 +782,792 @@ module loss_bg(address, clock, q);
 		altsyncram_component.width_byteena_a = 1;
 endmodule
 
+//FOR SCORE:
+//Memory Blocks for Digits 0-9:
+module digit0(address, clock, q);
+  parameter n = 9;    // memory width
+    parameter Mn = 8;   // address bits
+    parameter INIT_FILE = "./MIF/digit0_16_9.mif";
+
+	input wire [Mn-1:0] address;
+	input wire clock;
+	output [n-1:0]  q;
+	wire [n-1:0] sub_wire0;
+	wire [n-1:0] q = sub_wire0[n-1:0];
+
+	altsyncram	altsyncram_component (
+				.address_a (address),
+				.clock0 (clock),
+				.q_a (sub_wire0),
+				.aclr0 (1'b0),
+				.aclr1 (1'b0),
+				.address_b (1'b1),
+				.addressstall_a (1'b0),
+				.addressstall_b (1'b0),
+				.byteena_a (1'b1),
+				.byteena_b (1'b1),
+				.clock1 (1'b1),
+				.clocken0 (1'b1),
+				.clocken1 (1'b1),
+				.clocken2 (1'b1),
+				.clocken3 (1'b1),
+				.data_a ({n{1'b1}}),
+				.data_b (1'b1),
+				.eccstatus (),
+				.q_b (),
+				.rden_a (1'b1),
+				.rden_b (1'b1),
+				.wren_a (1'b0),
+				.wren_b (1'b0));
+	defparam
+		altsyncram_component.address_aclr_a = "NONE",
+		altsyncram_component.clock_enable_input_a = "BYPASS",
+		altsyncram_component.clock_enable_output_a = "BYPASS",
+		altsyncram_component.init_file = INIT_FILE,
+		altsyncram_component.intended_device_family = "Cyclone V",
+		altsyncram_component.lpm_hint = "ENABLE_RUNTIME_MOD=NO",
+		altsyncram_component.lpm_type = "altsyncram",
+		altsyncram_component.numwords_a = 256,
+		altsyncram_component.operation_mode = "ROM",
+		altsyncram_component.outdata_aclr_a = "NONE",
+		altsyncram_component.outdata_reg_a = "UNREGISTERED",
+		altsyncram_component.widthad_a = Mn,
+		altsyncram_component.width_a = n,
+		altsyncram_component.width_byteena_a = 1;
+
+endmodule
+
+module digit1(address, clock, q);
+  parameter n = 9;    // memory width
+    parameter Mn = 8;   // address bits
+    parameter INIT_FILE = "./MIF/digit1_16_9.mif";
+
+	input wire [Mn-1:0] address;
+	input wire clock;
+	output [n-1:0]  q;
+	wire [n-1:0] sub_wire0;
+	wire [n-1:0] q = sub_wire0[n-1:0];
+
+	altsyncram	altsyncram_component (
+				.address_a (address),
+				.clock0 (clock),
+				.q_a (sub_wire0),
+				.aclr0 (1'b0),
+				.aclr1 (1'b0),
+				.address_b (1'b1),
+				.addressstall_a (1'b0),
+				.addressstall_b (1'b0),
+				.byteena_a (1'b1),
+				.byteena_b (1'b1),
+				.clock1 (1'b1),
+				.clocken0 (1'b1),
+				.clocken1 (1'b1),
+				.clocken2 (1'b1),
+				.clocken3 (1'b1),
+				.data_a ({n{1'b1}}),
+				.data_b (1'b1),
+				.eccstatus (),
+				.q_b (),
+				.rden_a (1'b1),
+				.rden_b (1'b1),
+				.wren_a (1'b0),
+				.wren_b (1'b0));
+	defparam
+		altsyncram_component.address_aclr_a = "NONE",
+		altsyncram_component.clock_enable_input_a = "BYPASS",
+		altsyncram_component.clock_enable_output_a = "BYPASS",
+		altsyncram_component.init_file = INIT_FILE,
+		altsyncram_component.intended_device_family = "Cyclone V",
+		altsyncram_component.lpm_hint = "ENABLE_RUNTIME_MOD=NO",
+		altsyncram_component.lpm_type = "altsyncram",
+		altsyncram_component.numwords_a = 256,
+		altsyncram_component.operation_mode = "ROM",
+		altsyncram_component.outdata_aclr_a = "NONE",
+		altsyncram_component.outdata_reg_a = "UNREGISTERED",
+		altsyncram_component.widthad_a = Mn,
+		altsyncram_component.width_a = n,
+		altsyncram_component.width_byteena_a = 1;
+
+endmodule
+
+module digit2(address, clock, q);
+  parameter n = 9;    // memory width
+    parameter Mn = 8;   // address bits
+    parameter INIT_FILE = "./MIF/digit2_16_9.mif";
+
+	input wire [Mn-1:0] address;
+	input wire clock;
+	output [n-1:0]  q;
+	wire [n-1:0] sub_wire0;
+	wire [n-1:0] q = sub_wire0[n-1:0];
+
+	altsyncram	altsyncram_component (
+				.address_a (address),
+				.clock0 (clock),
+				.q_a (sub_wire0),
+				.aclr0 (1'b0),
+				.aclr1 (1'b0),
+				.address_b (1'b1),
+				.addressstall_a (1'b0),
+				.addressstall_b (1'b0),
+				.byteena_a (1'b1),
+				.byteena_b (1'b1),
+				.clock1 (1'b1),
+				.clocken0 (1'b1),
+				.clocken1 (1'b1),
+				.clocken2 (1'b1),
+				.clocken3 (1'b1),
+				.data_a ({n{1'b1}}),
+				.data_b (1'b1),
+				.eccstatus (),
+				.q_b (),
+				.rden_a (1'b1),
+				.rden_b (1'b1),
+				.wren_a (1'b0),
+				.wren_b (1'b0));
+	defparam
+		altsyncram_component.address_aclr_a = "NONE",
+		altsyncram_component.clock_enable_input_a = "BYPASS",
+		altsyncram_component.clock_enable_output_a = "BYPASS",
+		altsyncram_component.init_file = INIT_FILE,
+		altsyncram_component.intended_device_family = "Cyclone V",
+		altsyncram_component.lpm_hint = "ENABLE_RUNTIME_MOD=NO",
+		altsyncram_component.lpm_type = "altsyncram",
+		altsyncram_component.numwords_a = 256,
+		altsyncram_component.operation_mode = "ROM",
+		altsyncram_component.outdata_aclr_a = "NONE",
+		altsyncram_component.outdata_reg_a = "UNREGISTERED",
+		altsyncram_component.widthad_a = Mn,
+		altsyncram_component.width_a = n,
+		altsyncram_component.width_byteena_a = 1;
+
+endmodule
+
+module digit3(address, clock, q);
+  parameter n = 9;    // memory width
+    parameter Mn = 8;   // address bits
+    parameter INIT_FILE = "./MIF/digit3_16_9.mif";
+
+	input wire [Mn-1:0] address;
+	input wire clock;
+	output [n-1:0]  q;
+	wire [n-1:0] sub_wire0;
+	wire [n-1:0] q = sub_wire0[n-1:0];
+
+	altsyncram	altsyncram_component (
+				.address_a (address),
+				.clock0 (clock),
+				.q_a (sub_wire0),
+				.aclr0 (1'b0),
+				.aclr1 (1'b0),
+				.address_b (1'b1),
+				.addressstall_a (1'b0),
+				.addressstall_b (1'b0),
+				.byteena_a (1'b1),
+				.byteena_b (1'b1),
+				.clock1 (1'b1),
+				.clocken0 (1'b1),
+				.clocken1 (1'b1),
+				.clocken2 (1'b1),
+				.clocken3 (1'b1),
+				.data_a ({n{1'b1}}),
+				.data_b (1'b1),
+				.eccstatus (),
+				.q_b (),
+				.rden_a (1'b1),
+				.rden_b (1'b1),
+				.wren_a (1'b0),
+				.wren_b (1'b0));
+	defparam
+		altsyncram_component.address_aclr_a = "NONE",
+		altsyncram_component.clock_enable_input_a = "BYPASS",
+		altsyncram_component.clock_enable_output_a = "BYPASS",
+		altsyncram_component.init_file = INIT_FILE,
+		altsyncram_component.intended_device_family = "Cyclone V",
+		altsyncram_component.lpm_hint = "ENABLE_RUNTIME_MOD=NO",
+		altsyncram_component.lpm_type = "altsyncram",
+		altsyncram_component.numwords_a = 256,
+		altsyncram_component.operation_mode = "ROM",
+		altsyncram_component.outdata_aclr_a = "NONE",
+		altsyncram_component.outdata_reg_a = "UNREGISTERED",
+		altsyncram_component.widthad_a = Mn,
+		altsyncram_component.width_a = n,
+		altsyncram_component.width_byteena_a = 1;
+
+endmodule
+
+module digit4(address, clock, q);
+  parameter n = 9;    // memory width
+    parameter Mn = 8;   // address bits
+    parameter INIT_FILE = "./MIF/digit4_16_9.mif";
+
+	input wire [Mn-1:0] address;
+	input wire clock;
+	output [n-1:0]  q;
+	wire [n-1:0] sub_wire0;
+	wire [n-1:0] q = sub_wire0[n-1:0];
+
+	altsyncram	altsyncram_component (
+				.address_a (address),
+				.clock0 (clock),
+				.q_a (sub_wire0),
+				.aclr0 (1'b0),
+				.aclr1 (1'b0),
+				.address_b (1'b1),
+				.addressstall_a (1'b0),
+				.addressstall_b (1'b0),
+				.byteena_a (1'b1),
+				.byteena_b (1'b1),
+				.clock1 (1'b1),
+				.clocken0 (1'b1),
+				.clocken1 (1'b1),
+				.clocken2 (1'b1),
+				.clocken3 (1'b1),
+				.data_a ({n{1'b1}}),
+				.data_b (1'b1),
+				.eccstatus (),
+				.q_b (),
+				.rden_a (1'b1),
+				.rden_b (1'b1),
+				.wren_a (1'b0),
+				.wren_b (1'b0));
+	defparam
+		altsyncram_component.address_aclr_a = "NONE",
+		altsyncram_component.clock_enable_input_a = "BYPASS",
+		altsyncram_component.clock_enable_output_a = "BYPASS",
+		altsyncram_component.init_file = INIT_FILE,
+		altsyncram_component.intended_device_family = "Cyclone V",
+		altsyncram_component.lpm_hint = "ENABLE_RUNTIME_MOD=NO",
+		altsyncram_component.lpm_type = "altsyncram",
+		altsyncram_component.numwords_a = 256,
+		altsyncram_component.operation_mode = "ROM",
+		altsyncram_component.outdata_aclr_a = "NONE",
+		altsyncram_component.outdata_reg_a = "UNREGISTERED",
+		altsyncram_component.widthad_a = Mn,
+		altsyncram_component.width_a = n,
+		altsyncram_component.width_byteena_a = 1;
+
+endmodule
+
+module digit5(address, clock, q);
+  parameter n = 9;    // memory width
+    parameter Mn = 8;   // address bits
+    parameter INIT_FILE = "./MIF/digit5_16_9.mif";
+
+	input wire [Mn-1:0] address;
+	input wire clock;
+	output [n-1:0]  q;
+	wire [n-1:0] sub_wire0;
+	wire [n-1:0] q = sub_wire0[n-1:0];
+
+	altsyncram	altsyncram_component (
+				.address_a (address),
+				.clock0 (clock),
+				.q_a (sub_wire0),
+				.aclr0 (1'b0),
+				.aclr1 (1'b0),
+				.address_b (1'b1),
+				.addressstall_a (1'b0),
+				.addressstall_b (1'b0),
+				.byteena_a (1'b1),
+				.byteena_b (1'b1),
+				.clock1 (1'b1),
+				.clocken0 (1'b1),
+				.clocken1 (1'b1),
+				.clocken2 (1'b1),
+				.clocken3 (1'b1),
+				.data_a ({n{1'b1}}),
+				.data_b (1'b1),
+				.eccstatus (),
+				.q_b (),
+				.rden_a (1'b1),
+				.rden_b (1'b1),
+				.wren_a (1'b0),
+				.wren_b (1'b0));
+	defparam
+		altsyncram_component.address_aclr_a = "NONE",
+		altsyncram_component.clock_enable_input_a = "BYPASS",
+		altsyncram_component.clock_enable_output_a = "BYPASS",
+		altsyncram_component.init_file = INIT_FILE,
+		altsyncram_component.intended_device_family = "Cyclone V",
+		altsyncram_component.lpm_hint = "ENABLE_RUNTIME_MOD=NO",
+		altsyncram_component.lpm_type = "altsyncram",
+		altsyncram_component.numwords_a = 256,
+		altsyncram_component.operation_mode = "ROM",
+		altsyncram_component.outdata_aclr_a = "NONE",
+		altsyncram_component.outdata_reg_a = "UNREGISTERED",
+		altsyncram_component.widthad_a = Mn,
+		altsyncram_component.width_a = n,
+		altsyncram_component.width_byteena_a = 1;
+
+endmodule
+
+module digit6(address, clock, q);
+  parameter n = 9;    // memory width
+    parameter Mn = 8;   // address bits
+    parameter INIT_FILE = "./MIF/digit6_16_9.mif";
+
+	input wire [Mn-1:0] address;
+	input wire clock;
+	output [n-1:0]  q;
+	wire [n-1:0] sub_wire0;
+	wire [n-1:0] q = sub_wire0[n-1:0];
+
+	altsyncram	altsyncram_component (
+				.address_a (address),
+				.clock0 (clock),
+				.q_a (sub_wire0),
+				.aclr0 (1'b0),
+				.aclr1 (1'b0),
+				.address_b (1'b1),
+				.addressstall_a (1'b0),
+				.addressstall_b (1'b0),
+				.byteena_a (1'b1),
+				.byteena_b (1'b1),
+				.clock1 (1'b1),
+				.clocken0 (1'b1),
+				.clocken1 (1'b1),
+				.clocken2 (1'b1),
+				.clocken3 (1'b1),
+				.data_a ({n{1'b1}}),
+				.data_b (1'b1),
+				.eccstatus (),
+				.q_b (),
+				.rden_a (1'b1),
+				.rden_b (1'b1),
+				.wren_a (1'b0),
+				.wren_b (1'b0));
+	defparam
+		altsyncram_component.address_aclr_a = "NONE",
+		altsyncram_component.clock_enable_input_a = "BYPASS",
+		altsyncram_component.clock_enable_output_a = "BYPASS",
+		altsyncram_component.init_file = INIT_FILE,
+		altsyncram_component.intended_device_family = "Cyclone V",
+		altsyncram_component.lpm_hint = "ENABLE_RUNTIME_MOD=NO",
+		altsyncram_component.lpm_type = "altsyncram",
+		altsyncram_component.numwords_a = 256,
+		altsyncram_component.operation_mode = "ROM",
+		altsyncram_component.outdata_aclr_a = "NONE",
+		altsyncram_component.outdata_reg_a = "UNREGISTERED",
+		altsyncram_component.widthad_a = Mn,
+		altsyncram_component.width_a = n,
+		altsyncram_component.width_byteena_a = 1;
+
+endmodule
+
+module digit7(address, clock, q);
+  parameter n = 9;    // memory width
+    parameter Mn = 8;   // address bits
+    parameter INIT_FILE = "./MIF/digit7_16_9.mif";
+
+	input wire [Mn-1:0] address;
+	input wire clock;
+	output [n-1:0]  q;
+	wire [n-1:0] sub_wire0;
+	wire [n-1:0] q = sub_wire0[n-1:0];
+
+	altsyncram	altsyncram_component (
+				.address_a (address),
+				.clock0 (clock),
+				.q_a (sub_wire0),
+				.aclr0 (1'b0),
+				.aclr1 (1'b0),
+				.address_b (1'b1),
+				.addressstall_a (1'b0),
+				.addressstall_b (1'b0),
+				.byteena_a (1'b1),
+				.byteena_b (1'b1),
+				.clock1 (1'b1),
+				.clocken0 (1'b1),
+				.clocken1 (1'b1),
+				.clocken2 (1'b1),
+				.clocken3 (1'b1),
+				.data_a ({n{1'b1}}),
+				.data_b (1'b1),
+				.eccstatus (),
+				.q_b (),
+				.rden_a (1'b1),
+				.rden_b (1'b1),
+				.wren_a (1'b0),
+				.wren_b (1'b0));
+	defparam
+		altsyncram_component.address_aclr_a = "NONE",
+		altsyncram_component.clock_enable_input_a = "BYPASS",
+		altsyncram_component.clock_enable_output_a = "BYPASS",
+		altsyncram_component.init_file = INIT_FILE,
+		altsyncram_component.intended_device_family = "Cyclone V",
+		altsyncram_component.lpm_hint = "ENABLE_RUNTIME_MOD=NO",
+		altsyncram_component.lpm_type = "altsyncram",
+		altsyncram_component.numwords_a = 256,
+		altsyncram_component.operation_mode = "ROM",
+		altsyncram_component.outdata_aclr_a = "NONE",
+		altsyncram_component.outdata_reg_a = "UNREGISTERED",
+		altsyncram_component.widthad_a = Mn,
+		altsyncram_component.width_a = n,
+		altsyncram_component.width_byteena_a = 1;
+
+endmodule
+
+module digit8(address, clock, q);
+  parameter n = 9;    // memory width
+    parameter Mn = 8;   // address bits
+    parameter INIT_FILE = "./MIF/digit8_16_9.mif";
+
+	input wire [Mn-1:0] address;
+	input wire clock;
+	output [n-1:0]  q;
+	wire [n-1:0] sub_wire0;
+	wire [n-1:0] q = sub_wire0[n-1:0];
+
+	altsyncram	altsyncram_component (
+				.address_a (address),
+				.clock0 (clock),
+				.q_a (sub_wire0),
+				.aclr0 (1'b0),
+				.aclr1 (1'b0),
+				.address_b (1'b1),
+				.addressstall_a (1'b0),
+				.addressstall_b (1'b0),
+				.byteena_a (1'b1),
+				.byteena_b (1'b1),
+				.clock1 (1'b1),
+				.clocken0 (1'b1),
+				.clocken1 (1'b1),
+				.clocken2 (1'b1),
+				.clocken3 (1'b1),
+				.data_a ({n{1'b1}}),
+				.data_b (1'b1),
+				.eccstatus (),
+				.q_b (),
+				.rden_a (1'b1),
+				.rden_b (1'b1),
+				.wren_a (1'b0),
+				.wren_b (1'b0));
+	defparam
+		altsyncram_component.address_aclr_a = "NONE",
+		altsyncram_component.clock_enable_input_a = "BYPASS",
+		altsyncram_component.clock_enable_output_a = "BYPASS",
+		altsyncram_component.init_file = INIT_FILE,
+		altsyncram_component.intended_device_family = "Cyclone V",
+		altsyncram_component.lpm_hint = "ENABLE_RUNTIME_MOD=NO",
+		altsyncram_component.lpm_type = "altsyncram",
+		altsyncram_component.numwords_a = 256,
+		altsyncram_component.operation_mode = "ROM",
+		altsyncram_component.outdata_aclr_a = "NONE",
+		altsyncram_component.outdata_reg_a = "UNREGISTERED",
+		altsyncram_component.widthad_a = Mn,
+		altsyncram_component.width_a = n,
+		altsyncram_component.width_byteena_a = 1;
+
+endmodule
+
+module digit9(address, clock, q);
+  parameter n = 9;    // memory width
+    parameter Mn = 8;   // address bits
+    parameter INIT_FILE = "./MIF/digit9_16_9.mif";
+
+	input wire [Mn-1:0] address;
+	input wire clock;
+	output [n-1:0]  q;
+	wire [n-1:0] sub_wire0;
+	wire [n-1:0] q = sub_wire0[n-1:0];
+
+	altsyncram	altsyncram_component (
+				.address_a (address),
+				.clock0 (clock),
+				.q_a (sub_wire0),
+				.aclr0 (1'b0),
+				.aclr1 (1'b0),
+				.address_b (1'b1),
+				.addressstall_a (1'b0),
+				.addressstall_b (1'b0),
+				.byteena_a (1'b1),
+				.byteena_b (1'b1),
+				.clock1 (1'b1),
+				.clocken0 (1'b1),
+				.clocken1 (1'b1),
+				.clocken2 (1'b1),
+				.clocken3 (1'b1),
+				.data_a ({n{1'b1}}),
+				.data_b (1'b1),
+				.eccstatus (),
+				.q_b (),
+				.rden_a (1'b1),
+				.rden_b (1'b1),
+				.wren_a (1'b0),
+				.wren_b (1'b0));
+	defparam
+		altsyncram_component.address_aclr_a = "NONE",
+		altsyncram_component.clock_enable_input_a = "BYPASS",
+		altsyncram_component.clock_enable_output_a = "BYPASS",
+		altsyncram_component.init_file = INIT_FILE,
+		altsyncram_component.intended_device_family = "Cyclone V",
+		altsyncram_component.lpm_hint = "ENABLE_RUNTIME_MOD=NO",
+		altsyncram_component.lpm_type = "altsyncram",
+		altsyncram_component.numwords_a = 256,
+		altsyncram_component.operation_mode = "ROM",
+		altsyncram_component.outdata_aclr_a = "NONE",
+		altsyncram_component.outdata_reg_a = "UNREGISTERED",
+		altsyncram_component.widthad_a = Mn,
+		altsyncram_component.width_a = n,
+		altsyncram_component.width_byteena_a = 1;
+
+endmodule
+
+module renderDigit(clk, resetn, go, digit_value, startX, startY, VGA_x, VGA_y, VGA_color, VGA_write, done);
+		//VGA parameters
+    parameter RESOLUTION = "320x240";
+    parameter COLOR_DEPTH = 9;
+    parameter nX = (RESOLUTION == "640x480") ? 10 : ((RESOLUTION == "320x240") ? 9 : 8);
+    parameter nY = (RESOLUTION == "640x480") ? 9 : ((RESOLUTION == "320x240") ? 8 : 7);
+
+    //Inputs
+    input clk, resetn, go;
+    input [3:0] digit_value;
+
+		//It is a coordinate on the VGA: (startX, startY)
+    input [nX-1:0] startX;
+    input [nY-1:0] startY;
+
+    //Outputs
+    output reg [nX-1:0] VGA_x;
+    output reg [nY-1:0] VGA_y;
+    output reg [COLOR_DEPTH-1:0] VGA_color;
+    output reg VGA_write;
+    output reg done;
+
+    //Pixel counters for a 16x16 image
+		//Count to (15, 15)
+    reg [3:0] xcounter, ycounter;
+
+    //Address of the current pixel in the digit image
+    wire [7:0] addr;
+
+    assign addr = {ycounter, xcounter};
+
+    //Wires to store the pixel colours from each digit ROM
+    wire [8:0] c0, c1, c2, c3, c4;
+    wire [8:0] c5, c6, c7, c8, c9;
+
+    //Instantiate the ten digits from memory
+    digit0 d0(addr, clk, c0);
+    digit1 d1(addr, clk, c1);
+    digit2 d2(addr, clk, c2);
+    digit3 d3(addr, clk, c3);
+    digit4 d4(addr, clk, c4);
+    digit5 d5(addr, clk, c5);
+    digit6 d6(addr, clk, c6);
+    digit7 d7(addr, clk, c7);
+    digit8 d8(addr, clk, c8);
+    digit9 d9(addr, clk, c9);
+
+    //Based on what the digit value is (from 0-9) it will show the right image based on the color
+    always @(*) begin
+			case (digit_value)
+				4'd0: VGA_color = c0;
+				4'd1: VGA_color = c1;
+				4'd2: VGA_color = c2;
+				4'd3: VGA_color = c3;
+				4'd4: VGA_color = c4;
+				4'd5: VGA_color = c5;
+				4'd6: VGA_color = c6;
+				4'd7: VGA_color = c7;
+				4'd8: VGA_color = c8;
+				4'd9: VGA_color = c9;
+				default: VGA_color = c0;
+			endcase
+    end
+
+    //Draw the digit pixel by pixel
+    always @(posedge clk) begin
+			done <= 1'b0;
+			//The startX and startY is the location for each of the 10 score digit locations
+			//This will be provided when instantiating this module
+			//xcounter and ycounter are 4 bits
+			VGA_x <= startX + xcounter;
+			VGA_y <= startY + ycounter;
+			VGA_write <= go;
+			if (!resetn) begin
+				xcounter <= 4'd0;
+				ycounter <= 4'd0;
+				VGA_write <= 1'b0;
+				done <= 1'b0;
+			end
+
+			else if (go) begin
+				//Last pixel of the 16x16 image
+				if (ycounter == 4'd15 && xcounter == 4'd15) begin
+					done <= 1'b1;
+					xcounter <= 4'd0;
+					ycounter <= 4'd0;
+				end
+
+				//Move to the next row
+				else if (xcounter == 4'd15) begin
+					xcounter <= 4'd0;
+					ycounter <= ycounter + 4'd1;
+				end
+
+				//Move to the next pixel
+				else begin
+					xcounter <= xcounter + 4'd1;
+				end
+			end
+    end
+endmodule
+
+
+//Draw each digit one at a time, not all at once in renderScore
+module renderScore(clk, resetn, go, BCDScore, VGA_x, VGA_y, VGA_color, VGA_write, done);
+	//VGA parameters
+    parameter RESOLUTION = "320x240";
+    parameter COLOR_DEPTH = 9;
+    parameter nX = (RESOLUTION == "640x480") ? 10 : ((RESOLUTION == "320x240") ? 9 : 8);
+    parameter nY = (RESOLUTION == "640x480") ? 9 : ((RESOLUTION == "320x240") ? 8 : 7);
+
+    //The position of the score
+		//Where the score appears on the screen
+		//Starts drawing at horizontal pixel 160
+		//Start drawing at vertical pixel 10
+		//Starts at (160, 10)
+		//Since it starts at 160, it will draw from X = 160 to X = 319 (16 x 10 = 160 pixels)	
+    parameter leftX = 160;
+    parameter topY = 10;
+
+    //Inputs
+    input clk, resetn, go;
+
+		//The BCD score provided by the ScoreConversion Module
+		//Each 4 bit clump is a decimal score
+		//The 40 bits BCD represent a 10-digit decimal score
+    input [39:0] BCDScore;
+
+    // Outputs
+    output [nX-1:0] VGA_x;
+    output [nY-1:0] VGA_y;
+    output [COLOR_DEPTH-1:0] VGA_color;
+    output VGA_write;
+    output reg done;
+
+    //Store the score while drawing
+		//To prevent the score from changing, we store BCDScore in score_stored
+		//This will use the same score to produce the VGA output 
+    reg [39:0] score_stored;
+
+    //Keep track of which digit is being drawn
+		//The "clump of 4" digits (0-9)
+		//Ex. [39:36] is digit_index 0, [3:0] is digit_index 9
+    reg [3:0] digit_index;
+		
+		//either 0 or 1
+		//If 1, it will draw, if 0 it will not draw score
+    reg drawing; 
+
+    //Signals connecting to renderDigit
+		//This is what tells renderDigit what the decimal value of current digit is
+		//It also tells renderDigit the location of the starting X and starting Y coordinates for the current digit
+    reg [3:0] digit_value;
+    reg [nX-1:0] digit_startX;
+    wire [nY-1:0] digit_startY;
+
+		//digit_done will indicate if the current digit is finished rendering (generated by renderDigit)
+    wire digit_done;
+		//digit_go is like an enable that tells renderDigit to draw the current digit
+    wire digit_go;
+
+		//Decide if a digit is done being drawn and draw it if digit_go is 1
+		//will only draw if drawing is 1 and digit_done is 0
+    assign digit_go = drawing && !digit_done;
+
+    //Calculate the position of the current digit
+		//Set up the position of the start X and start Y
+    always @(*) begin
+			//Increments the starting position of X based on what digit index we are currently drawing
+			case(digit_index)
+				0: digit_startX = leftX;
+				1: digit_startX = leftX + 16;
+				2: digit_startX = leftX + 32;
+				3: digit_startX = leftX + 48;
+				4: digit_startX = leftX + 64;
+				5: digit_startX = leftX + 80;
+				6: digit_startX = leftX + 96;
+				7: digit_startX = leftX + 112;
+				8: digit_startX = leftX + 128;
+				9: digit_startX = leftX + 144;
+				default: digit_startX = leftX;
+			endcase
+		end
+
+    assign digit_startY = topY;
+
+    //Select the BCD digit to display
+		//Selects which "clump of 4" to display based on digit_index
+		//digit_value is the value it shows
+    always @(*) begin
+			case (digit_index)
+				4'd0: digit_value = score_stored[39:36];
+				4'd1: digit_value = score_stored[35:32];
+				4'd2: digit_value = score_stored[31:28];
+				4'd3: digit_value = score_stored[27:24];
+				4'd4: digit_value = score_stored[23:20];
+				4'd5: digit_value = score_stored[19:16];
+				4'd6: digit_value = score_stored[15:12];
+				4'd7: digit_value = score_stored[11:8];
+				4'd8: digit_value = score_stored[7:4];
+				4'd9: digit_value = score_stored[3:0];
+				default: digit_value = 4'd0;
+			endcase
+    end
+
+		//Instantiate renderDigit which is used to render a single digit
+		//renderDigit --> displays a single digit, at the location specified
+		//renderScore --> takes the entire score and tells renderDigit what to show and where
+    //One renderDigit instance draws all ten digits
+    renderDigit render_digit(clk, resetn, digit_go, digit_value, digit_startX, digit_startY, VGA_x, VGA_y, VGA_color, VGA_write, digit_done);
+
+    //Drawing
+    always @(posedge clk) begin
+			done <= 1'b0;
+
+			//Sets drawing to 0
+			//CLears the stored score
+			if (!resetn) begin
+				drawing <= 1'b0;
+				digit_index <= 4'd0;
+				score_stored <= 40'd0;
+			end
+
+			//When go is 1 and we aren't drawing something already
+			//Sets drawing to 1
+			//Start drawing the score
+			//Saves the present score
+			else if (go && !drawing) begin
+				drawing <= 1'b1;
+				digit_index <= 4'd0;
+				score_stored <= BCDScore;
+			end
+
+			//Digit finished drawing when digit_done is 1 (which is sent by renderDigit)
+			//Current digit has finished drawing
+			else if (drawing && digit_done) begin
+				//All ten digits have been drawn
+				//Checking if the digit_index reached the max (9, as the BCDScore only can be 10 digits)
+				//If it was reached, then all the digits were drawn and the score is finished
+				if (digit_index == 4'd9) begin
+					drawing <= 1'b0;
+					digit_index <= 4'd0;
+					done <= 1'b1;
+				end
+
+				//Move to the next digit only if we haven't reached the end of the index yet
+				//ie. if digit_index is less than 9, we still have other digits to render
+				else begin
+					digit_index <= digit_index + 4'd1;
+				end
+			end
+    end
+endmodule
+
 module render_bg(clk, resetn, go, state, VGA_x, VGA_y, VGA_color, VGA_write, done);
 	// parameters from object
 	parameter RESOLUTION = "320x240"; // "640x480" "320x240" "160x120"
@@ -1061,10 +1847,11 @@ module render_grid(clk, resetn, go, grid_in, VGA_x, VGA_y, VGA_color, VGA_write,
 	end
 endmodule
 
-module render(clk, resetn, grid_in, state, VGA_x, VGA_y, VGA_color, VGA_write);
+module render(clk, resetn, grid_in, state, BCDScore, VGA_x, VGA_y, VGA_color, VGA_write);
     input clk, resetn;
     input [63:0] grid_in;
     input [1:0] state;
+	 input [39:0] BCDScore;
 
 	parameter RESOLUTION = "320x240"; // "640x480" "320x240" "160x120"
     parameter COLOR_DEPTH = 9; // 9 6 3
@@ -1083,21 +1870,23 @@ module render(clk, resetn, grid_in, state, VGA_x, VGA_y, VGA_color, VGA_write);
     output reg VGA_write;                      // pixel write control
 
 	// need 3 FSM states for DRAWING_DONE, DRAWING_BG, or DRAWING_GRID
-	parameter [1:0] DRAWING_DONE = 2'b00, DRAWING_BG = 2'b01, DRAWING_GRID = 2'b10;
+	parameter [1:0] DRAWING_DONE = 2'b00, DRAWING_BG = 2'b01, DRAWING_GRID = 2'b10, DRAWING_SCORE = 2'b11;
 
-	wire bg_done, grid_done, bg_write, grid_write;
-	wire [nX-1:0] bg_x, grid_x;
-	wire [nY-1:0] bg_y, grid_y;
-	wire [COLOR_DEPTH-1:0] bg_color, grid_color;
+	wire bg_done, grid_done, score_done, bg_write, grid_write, score_write;
+	wire [nX-1:0] bg_x, grid_x, score_x;
+	wire [nY-1:0] bg_y, grid_y, score_y;
+	wire [COLOR_DEPTH-1:0] bg_color, grid_color, score_color;
 	reg [1:0] drawing;
 	wire bg_go = (drawing == DRAWING_BG) && !bg_done;
 	wire grid_go = (drawing == DRAWING_GRID) && !grid_done;
+	wire score_go = (drawing == DRAWING_SCORE) && !score_done;
 
 	reg [63:0] display_grid;
 	reg [1:0] display_state;
 
 	render_bg renderbg(clk, resetn, bg_go, display_state, bg_x, bg_y, bg_color, bg_write, bg_done);
 	render_grid rendergrid(clk, resetn, grid_go, display_grid, grid_x, grid_y, grid_color, grid_write, grid_done);
+	renderScore renderscore(clk, resetn, score_go, BCDScore, score_x, score_y, score_color, score_write, score_done);
 
 	always @(*) begin
 		VGA_x = bg_x;
@@ -1122,6 +1911,12 @@ module render(clk, resetn, grid_in, state, VGA_x, VGA_y, VGA_color, VGA_write);
 				VGA_y = grid_y;
 				VGA_color = grid_color;
 				VGA_write = grid_write;
+			end
+			DRAWING_SCORE: begin
+				VGA_x = score_x;
+				VGA_y = score_y;
+				VGA_color = score_color;
+				VGA_write = score_write;
 			end
 		endcase
 	end
@@ -1199,6 +1994,12 @@ module render(clk, resetn, grid_in, state, VGA_x, VGA_y, VGA_color, VGA_write);
 				// render grid
 				DRAWING_GRID: begin
 					if (grid_done) begin
+						drawing <= DRAWING_SCORE;
+					end
+				end
+				//render Score
+				DRAWING_SCORE: begin
+					if (score_done) begin
 						drawing <= DRAWING_DONE;
 					end
 				end
