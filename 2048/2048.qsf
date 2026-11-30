@@ -28,12 +28,29 @@
 
 set_global_assignment -name DEVICE 5CSEMA5F31C6
 set_global_assignment -name FAMILY "Cyclone V"
-set_global_assignment -name TOP_LEVEL_ENTITY "vga_demo"
+set_global_assignment -name TOP_LEVEL_ENTITY top
 set_global_assignment -name VERILOG_FILE vga_adapter/vga_pll.v
 set_global_assignment -name VERILOG_FILE vga_adapter/vga_adapter.v
 set_global_assignment -name VERILOG_FILE vga_adapter/vga_address_translator.v
 set_global_assignment -name VERILOG_FILE vga_adapter/vga_controller.v
-set_global_assignment -name VERILOG_FILE vga_demo.v
+set_global_assignment -name VERILOG_FILE top.v
+set_global_assignment -name VERILOG_FILE render.v
+set_global_assignment -name VERILOG_FILE gamecontroller.v
+set_global_assignment -name VERILOG_FILE gamestatefsm.v
+set_global_assignment -name VERILOG_FILE inputcontroller.v
+set_global_assignment -name VERILOG_FILE movecontroller.v
+set_global_assignment -name VERILOG_FILE init.v
+set_global_assignment -name VERILOG_FILE gridmemory.v
+set_global_assignment -name VERILOG_FILE random.v
+set_global_assignment -name VERILOG_FILE endchecker.v
+set_global_assignment -name VERILOG_FILE validitychecker.v
+set_global_assignment -name VERILOG_FILE scoreCalc.v
+set_global_assignment -name VERILOG_FILE transpose.v
+set_global_assignment -name VERILOG_FILE flip.v
+set_global_assignment -name VERILOG_FILE compact.v
+set_global_assignment -name VERILOG_FILE combine.v
+set_global_assignment -name VERILOG_FILE renderScore.v
+set_global_assignment -name VERILOG_FILE scoreconversion.v
 
 set_global_assignment -name DEVICE_FILTER_PACKAGE FBGA
 set_global_assignment -name CYCLONEII_RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
@@ -794,7 +811,7 @@ set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
 set_global_assignment -name POWER_PRESET_COOLING_SOLUTION "23 MM HEAT SINK WITH 200 LFPM AIRFLOW"
 set_global_assignment -name POWER_BOARD_THERMAL_MODEL "NONE (CONSERVATIVE)"
 
-set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Lite Edition"
+set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Standard Edition"
 set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
 set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
 set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top

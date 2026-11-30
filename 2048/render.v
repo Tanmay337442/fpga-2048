@@ -1416,7 +1416,6 @@ module renderDigit(clk, resetn, go, digit_value, startX, startY, VGA_x, VGA_y, V
     end
 endmodule
 
-
 //Draw each digit one at a time, not all at once in renderScore
 module renderScore(clk, resetn, go, BCDScore, VGA_x, VGA_y, VGA_color, VGA_write, done);
 	//VGA parameters
