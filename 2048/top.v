@@ -22,7 +22,13 @@ module top(CLOCK_50, SW, KEY, LEDR, VGA_R, VGA_G, VGA_B, VGA_HS, VGA_VS,
     output VGA_CLK;    
 
 	// fire reset when SW9 is up for now (later use KEY0 and replace keys with PS2 keyboard)
-	wire resetn = ~SW[9];
+    wire reset1;
+	reg reset2, resetn;
+    assign reset1 = ~SW[9];
+    always @(posedge CLOCK_50) begin
+        reset2 <= reset1;
+        resetn <= reset2;
+    end
 
 	// game logic wiring
 	wire [63:0] grid; // current grid
@@ -32,7 +38,8 @@ module top(CLOCK_50, SW, KEY, LEDR, VGA_R, VGA_G, VGA_B, VGA_HS, VGA_VS,
 
 	// INIT = 2'b00, PLAYING = 2'b01, WIN = 2'b10, LOSS = 2'b11
 	assign LEDR[1:0] = state; // light up LEDRs based on states
-	assign LEDR[9:2] = 8'b0;
+    assign LEDR[9:6] = ~KEY;
+	assign LEDR[5:2] = 8'b0;
 
 	wire [COLOR_DEPTH-1:0] color;
     wire [nX-1:0] X;

@@ -21,13 +21,13 @@ module gamecontroller(clk, resetn, key, grid, state, score);
 
     // movement logic wiring
     wire [1:0] move_2bit;
-    wire key_enable_initial; // pulse high one clock cycle during a move press
+    // wire key_enable_initial; // pulse high one clock cycle during a move press
     wire key_enable; // delayed enable from key_enable_initial to account for logic timing
-    reg [2:0] key_delay;
+    // reg [2:0] key_delay;
     wire valid_enable; // remains high when a move is valid
     wire [63:0] updated_grid;
     wire [31:0] score_to_add;
-
+    /*
     always @(posedge clk) begin
         if (!resetn) begin
             key_delay <= 3'b000;
@@ -38,9 +38,10 @@ module gamecontroller(clk, resetn, key, grid, state, score);
     end
 
     assign key_enable = key_delay[2];
+    */
 
     // output move_2bit and key_enable, move_2bit sticks to the last move made
-    inputcontroller inputcontrol(clk, resetn, key, move_2bit, key_enable_initial);
+    inputcontroller inputcontrol(clk, resetn, key, move_2bit, key_enable);
     // input the move and grid to get the updated grid and score to add to the current score
     // updating the grid will only take place based on the key_enable pulse
     movecontroller movecontrol(move_2bit, grid, updated_grid, score_to_add);

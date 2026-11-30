@@ -878,10 +878,10 @@ module render_cell(clk, resetn, go, cell_num, row, col, VGA_x, VGA_y, VGA_color,
     parameter COLOR_DEPTH = 9;
 	
 	// constants for coords
-	parameter leftX = 78;
-	parameter topY = 38;
-	parameter shiftX = 44;
-	parameter shiftY = 44;
+	parameter leftX = 92;
+	parameter topY = 52;
+	parameter shiftX = 35;
+	parameter shiftY = 35;
 
 	// inputs and outputs
 	input clk, resetn, go;
