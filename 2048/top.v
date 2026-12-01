@@ -1,5 +1,6 @@
 module top(CLOCK_50, SW, KEY, LEDR, VGA_R, VGA_G, VGA_B, VGA_HS, VGA_VS,
-           VGA_BLANK_N, VGA_SYNC_N, VGA_CLK, PS2_CLK, PS2_DAT);
+           VGA_BLANK_N, VGA_SYNC_N, VGA_CLK, PS2_CLK, PS2_DAT, AUD_ADCDAT, AUD_BCLK,
+           AUD_ADCLRCK, AUD_DACLRCK, FPGA_I2C_SDAT, AUD_XCK, AUD_DACDAT, FPGA_I2C_SCLK);
 
 	parameter RESOLUTION = "320x240"; // "640x480" "320x240" "160x120"
     parameter COLOR_DEPTH = 9; // 9 6 3
@@ -21,7 +22,21 @@ module top(CLOCK_50, SW, KEY, LEDR, VGA_R, VGA_G, VGA_B, VGA_HS, VGA_VS,
     output VGA_VS;
     output VGA_BLANK_N;
     output VGA_SYNC_N;
-    output VGA_CLK;    
+    output VGA_CLK;
+
+    // audio inputs/outputs
+    input				AUD_ADCDAT;
+
+    // Bidirectionals
+    inout				AUD_BCLK;
+    inout				AUD_ADCLRCK;
+    inout				AUD_DACLRCK;
+    inout				FPGA_I2C_SDAT;
+
+    // Outputs
+    output				AUD_XCK;
+    output				AUD_DACDAT;
+    output				FPGA_I2C_SCLK;
 
 	// fire reset when SW9 is up for now (later use KEY0 and replace keys with PS2 keyboard)
     wire reset1;
@@ -40,7 +55,11 @@ module top(CLOCK_50, SW, KEY, LEDR, VGA_R, VGA_G, VGA_B, VGA_HS, VGA_VS,
 	wire [1:0] state;
 	wire [31:0] score;
     wire [39:0] BCDScore;
-	gamecontroller gamecontrol(CLOCK_50, resetn, key, grid, state, score);
+    wire score_enable;
+	gamecontroller gamecontrol(CLOCK_50, resetn, key, grid, state, score, score_enable);
+
+    wire [1:0] valid_trigger;
+    assign valid_trigger = {score_enable, ~resetn};
 
 	// INIT = 2'b00, PLAYING = 2'b01, WIN = 2'b10, LOSS = 2'b11
 	assign LEDR[1:0] = state; // light up LEDRs based on states
@@ -77,4 +96,17 @@ module top(CLOCK_50, SW, KEY, LEDR, VGA_R, VGA_G, VGA_B, VGA_HS, VGA_VS,
         // by default show grid as background image
 		defparam VGA.BACKGROUND_IMAGE = "./MIF/grid_bg.mif";
 		defparam VGA.COLOR_DEPTH = COLOR_DEPTH;
+
+    // instantiate audio controller
+    audio_demo audiocontrol(
+	CLOCK_50,
+	valid_trigger,
+	AUD_ADCDAT,
+	AUD_BCLK,
+	AUD_ADCLRCK,
+	AUD_DACLRCK,
+	FPGA_I2C_SDAT,
+	AUD_XCK,
+	AUD_DACDAT,
+    FPGA_I2C_SCLK);
 endmodule

@@ -1,10 +1,11 @@
 // wire all logic-related modules together
-module gamecontroller(clk, resetn, key, grid, state, score);
+module gamecontroller(clk, resetn, key, grid, state, score, score_enable);
     input clk, resetn;
     input [3:0] key;
     output [63:0] grid; // current grid
     output [1:0] state;
     output [31:0] score;
+    output score_enable;
 
     // game state and endchecker wiring
     wire initialized, win, loss, move_enable;
@@ -107,6 +108,6 @@ module gamecontroller(clk, resetn, key, grid, state, score);
 
     // once a move is completed, need to enable scoring which will only occur for one cycle
     // must be allowed to make a move, the move must be valid, and key enable will only pulse high one cycle
-    wire score_enable = (generatorstate == WAITING && move_enable && valid_enable && key_enable);
+    assign score_enable = (generatorstate == WAITING && move_enable && valid_enable && key_enable);
     scoreCalc scorecalc(score_to_add, clk, score_enable, resetn, score);
 endmodule

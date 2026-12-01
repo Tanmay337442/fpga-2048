@@ -51,6 +51,17 @@ set_global_assignment -name VERILOG_FILE compact.v
 set_global_assignment -name VERILOG_FILE combine.v
 set_global_assignment -name VERILOG_FILE scoreconversion.v
 set_global_assignment -name VERILOG_FILE keyboardcontroller.v
+set_global_assignment -name VERILOG_FILE audio_demo.v
+set_global_assignment -name VERILOG_FILE audio_controller/Audio_Controller.v
+set_global_assignment -name VERILOG_FILE audio_controller/Audio_Clock.v
+set_global_assignment -name VERILOG_FILE audio_controller/Altera_UP_Audio_Bit_Counter.v
+set_global_assignment -name VERILOG_FILE audio_controller/Altera_UP_Audio_In_Deserializer.v
+set_global_assignment -name VERILOG_FILE audio_controller/Altera_UP_Audio_Out_Serializer.v
+set_global_assignment -name VERILOG_FILE audio_controller/Altera_UP_Clock_Edge.v
+set_global_assignment -name VERILOG_FILE audio_controller/Altera_UP_SYNC_FIFO.v
+set_global_assignment -name VERILOG_FILE audio_controller/avconf.v
+set_global_assignment -name VERILOG_FILE audio_controller/I2C_Controller.v
+set_global_assignment -name VERILOG_FILE audio_controller/Audio.v
 
 set_global_assignment -name DEVICE_FILTER_PACKAGE FBGA
 set_global_assignment -name CYCLONEII_RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
