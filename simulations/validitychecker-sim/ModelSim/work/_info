@@ -1,0 +1,90 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/ishra/OneDrive/Desktop/ECE241/milestone 1 updated/Simulations/validitychecker-sim/ModelSim
+vcomparator
+Z1 !s110 1795011875
+!i10b 1
+!s100 7Bi9YHoY@7AKbGoTo52JT3
+IP`mn5Xk`fCLP=`Qj3@@0>2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1795011849
+Z4 8../validitychecker.v
+Z5 F../validitychecker.v
+L0 1
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1795011875.000000
+Z8 !s107 ../validitychecker.v|
+Z9 !s90 -reportprogress|300|../validitychecker.v|
+!i113 1
+Z10 tCvgOpt 0
+vmux2to1
+R1
+!i10b 1
+!s100 hWeHWl>6FQ8]fa3Jk4Khi0
+IVl96NA357kClGZJnloeFX0
+R2
+R0
+R3
+R4
+R5
+L0 18
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vtestbench
+Z11 !s110 1795011876
+!i10b 1
+!s100 J6ODbPfMR2mA9kYSM`n?a2
+IKinEnDl9niNdFJfjfNBI^2
+R2
+R0
+w1794977956
+8testbench.v
+Ftestbench.v
+L0 3
+R6
+r1
+!s85 0
+31
+!s108 1795011876.000000
+!s107 testbench.v|
+!s90 -reportprogress|300|testbench.v|
+!i113 1
+R10
+vvaliditychecker
+R11
+!i10b 1
+!s100 JmieO;b^SiAkS8;WLhN6F1
+IH=S`GGYW;c0P;Ib9GhkbC3
+R2
+R0
+R3
+R4
+R5
+L0 38
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10

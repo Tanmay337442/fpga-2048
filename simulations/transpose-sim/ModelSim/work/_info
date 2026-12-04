@@ -1,0 +1,90 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/ishra/OneDrive/Desktop/ECE241/milestone 1 updated/Simulations/transpose-sim/ModelSim
+vmux2to1
+Z1 !s110 1794977215
+!i10b 1
+!s100 lN:e2VTdj]o?@;E2KAn1]0
+InZA]PF:[oAb9]=GkRPjm[3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1794971029
+Z4 8../transpose.v
+Z5 F../transpose.v
+L0 2
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1794977215.000000
+Z8 !s107 ../transpose.v|
+Z9 !s90 -reportprogress|300|../transpose.v|
+!i113 1
+Z10 tCvgOpt 0
+vtestbench
+R1
+!i10b 1
+!s100 f<B@Hi=l88WNMX>??W]5a3
+IdIFdO75N9fe7`jNKF2h_?1
+R2
+R0
+w1794977207
+8testbench.v
+Ftestbench.v
+L0 3
+R6
+r1
+!s85 0
+31
+R7
+!s107 testbench.v|
+!s90 -reportprogress|300|testbench.v|
+!i113 1
+R10
+vtranspose
+R1
+!i10b 1
+!s100 ]L1Tn7m^ZX`nRIg@z2b;O2
+IT4A[md@`5g6zFb6d0Po_k3
+R2
+R0
+R3
+R4
+R5
+L0 101
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+vtranspose_grid
+R1
+!i10b 1
+!s100 `SBFQm=EmP=ZQamP72>083
+Ic^W5Ui77T3Oe02:U:I:kz2
+R2
+R0
+R3
+R4
+R5
+L0 20
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
