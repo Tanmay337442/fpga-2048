@@ -8,7 +8,7 @@ Squares with the same value merge into each other and increase the new square va
 | Module | Description |
 | --- | --- |
 | transpose.v | Move Game Logic - Transposes the grid across the main diagonal |
-| flip.v | Move Game Logic - Flips the grid across a centre line |
+| flip.v | Move Game Logic - Flips the grid across a vertical centre line |
 | compact.v | Move Game Logic - Removes the space between non-zero squares |
 | combine.v | Move Game Logic - Compares adjacent squares and increments the value for the same squares |
 | endChecker.v | Identifies if a game has any empty squares, whether any square has the value 2048, and if the game has been lost |
