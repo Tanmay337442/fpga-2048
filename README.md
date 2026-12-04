@@ -35,10 +35,12 @@ Squares with the same value merge into each other and increase the new square va
 ### Simulation with Testbenches
 You can run the available testbenches in ModelSim through ``` cd ..\<simulation-folder>\ModelSim```, then run ```do testbench.tcl```.
 Ensure that the top module for the simulation is present. The folder structure should appear as follows:
-<simulation-folder> /
---> <top.v-file>
---> ModelSim / 
-    --> testbench.tcl
-    --> wave.do
-    --> testbench.v
+```
+<simulation-folder>/
+├── <top.v-file>
+└── ModelSim/
+    ├── testbench.tcl
+    ├── wave.do
+    └── testbench.v
+```
 
