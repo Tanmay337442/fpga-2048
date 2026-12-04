@@ -12,7 +12,7 @@ Squares with the same value merge into each other and increase the new square va
 | compact.v | Move Game Logic - Removes the space between non-zero squares |
 | combine.v | Move Game Logic - Compares adjacent squares and increments the value for the same squares |
 | endChecker.v | Identifies if a game has any empty squares, whether any square has the value 2048, and if the game has been lost |
-| keyboardcontroller.v and inputcontroller.v | Handles input coming from the PS/2 keyboard |
+| keyboardcontroller.v and inputcontroller.v | Handles input coming from the PS/2 keyboard (WASD) and game reset |
 | movecontroller.v | Determines and applies the order of transpose, flip, compact, combine for handling up, down, left, right movement to grid |
 | gamecontroller.v | Instantiates game modules and uses an FSM to control logic before VGA upload |
 | gridmemory.v | 4-bit registers to store each square's value |
