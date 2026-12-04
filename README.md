@@ -21,4 +21,4 @@ Squares with the same value merge into each other and increase the new square va
 | validitychecker.v | Compares stored grid with new grid using a comparator with XOR logic |
 | init.v | Produces an initialized grid with random square placement when the game is reset |
 | gamestatefsm.v | An FSM that determines the state of the curren game: INIT, WIN, LOSS, PLAYING |
-| render.v | Displays the MIF files for score, square values, and three backgrounds depending on the game state, and values from game logic modules |
+| render.v | Displays the MIF files for score, square values, and three backgrounds depending on the game state, and values from game logic modules on the VGA Display Monitor |
