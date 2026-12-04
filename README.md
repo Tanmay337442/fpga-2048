@@ -32,6 +32,13 @@ Squares with the same value merge into each other and increase the new square va
 | S (Keyboard) | Move full grid down |
 | D (Keyboard) | Move full grid right |
 
+### Game Operation on the DE1-SoC Board
+1. Download the 2048 folder containing the MIF folder, vga_adapter, and Verilog files.
+2. In Quartus, open 2048.qpf, which is the Quartus Project File.
+3. Ensure the board is set to 5CSEMA5F31C6.
+4. Ensure the FPGA board is connected to the PS/2 keyboard and VGA monitor.
+5. Compile and run the game.
+
 ### Simulation with Testbenches
 You can run the available testbenches in ModelSim through ``` cd ..\<simulation-folder>\ModelSim```, then run ```do testbench.tcl```.
 Ensure that the top module for the simulation is present. The folder structure should appear as follows:
