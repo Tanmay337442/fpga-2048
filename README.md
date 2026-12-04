@@ -22,3 +22,12 @@ Squares with the same value merge into each other and increase the new square va
 | init.v | Produces an initialized grid with random square placement when the game is reset |
 | gamestatefsm.v | An FSM that determines the state of the current game: INIT, WIN, LOSS, PLAYING |
 | render.v | Displays the MIF files for score, square values, and three backgrounds depending on the game state, and values from game logic modules on the VGA Display Monitor |
+
+### Game Controls
+| Input | Control |
+| --- | --- |
+| KEY[0] | Full game reset and board init with randomly placed squares |
+| W (Keyboard) | Move full grid up |
+| A (Keyboard) | Move full grid left |
+| S (Keyboard) | Move full grid down |
+| D (Keyboard) | Move full grid right |
