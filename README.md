@@ -10,15 +10,15 @@ Squares with the same value merge into each other and increase the new square va
 | transpose.v | Move Game Logic - Transposes the grid across the main diagonal |
 | flip.v | Move Game Logic - Flips the grid across a centre line |
 | compact.v | Move Game Logic - Removes the space between non-zero squares |
-| combine.v | Move Game Logic - Compares adjacent squares and increments the value for same squares |
+| combine.v | Move Game Logic - Compares adjacent squares and increments the value for the same squares |
 | endChecker.v | Identifies if a game has any empty squares, whether any square has the value 2048, and if the game has been lost |
 | keyboardcontroller.v and inputcontroller.v | Handles input coming from the PS/2 keyboard |
 | movecontroller.v | Determines and applies the order of transpose, flip, compact, combine for handling up, down, left, right movement to grid |
 | gamecontroller.v | Instantiates game modules and uses an FSM to control logic before VGA upload |
 | gridmemory.v | 4-bit registers to store each square's value |
 | scoreCalc.v and scoreconversion.v | Accumulator and register for updating total score and Double Dabble Algorithm to convert binary score to BCD for VGA display |
-| random.v | Pseudo-random square placement for new 2 squares after a move using linear feedback shift register |
+| random.v | Pseudo-random square placement for new 2 squares after a move using a linear feedback shift register |
 | validitychecker.v | Compares stored grid with new grid using a comparator with XOR logic |
 | init.v | Produces an initialized grid with random square placement when the game is reset |
-| gamestatefsm.v | An FSM that determines the state of the curren game: INIT, WIN, LOSS, PLAYING |
+| gamestatefsm.v | An FSM that determines the state of the current game: INIT, WIN, LOSS, PLAYING |
 | render.v | Displays the MIF files for score, square values, and three backgrounds depending on the game state, and values from game logic modules on the VGA Display Monitor |
